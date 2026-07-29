@@ -1,0 +1,3 @@
+**
+# for this example, all we need is the kubernetes yaml in the deploy context
+!k8s.yml

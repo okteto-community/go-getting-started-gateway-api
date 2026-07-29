@@ -1,0 +1,6 @@
+.vscode
+.oktetoignore
+.stignore
+k8s.yml
+LICENSE
+README.md
